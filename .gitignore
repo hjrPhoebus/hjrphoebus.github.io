@@ -1,0 +1,17 @@
+# Local OS and editor files
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local builds and logs
+node_modules/
+_site/
+.jekyll-cache/
+*.log
+.env
+.env.*
+!.env.example
